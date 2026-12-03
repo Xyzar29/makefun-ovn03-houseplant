@@ -1,10 +1,12 @@
 # Drama Queen Houseplant
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
-[![Competition](https://img.shields.io/badge/competition-Drama%20Queen%20Houseplant-16a34a)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
-[![Prize](https://img.shields.io/badge/prize-%242-059669)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![make.fun · u-adzinsyariif-drama-queen-houseplant-8e43dba3](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Xyzar29/makefun-ovn03-houseplant/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Xyzar29/makefun-ovn03-houseplant/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
 Entry for the [Drama Queen Houseplant](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3) bounty on [make.fun](https://make.fun): one short line in the voice of a neglected houseplant, as dramatic and funny as possible.
+
+Referral code: `86zc8pnt` — https://make.fun/r/86zc8pnt
 
 ## The line
 
